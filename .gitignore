@@ -1,0 +1,26 @@
+# Allowlist mode: ignore everything by default
+*
+
+# Keep this file
+!.gitignore
+
+# Keep UI module
+!APP/
+!APP/ui/
+!APP/ui/**
+
+# Keep INF module
+!Inf/
+!Inf/**
+
+# Keep COM module
+!Com/
+!Com/**
+
+# Keep only LVGL port files (custom drivers)
+!Middlewares/
+!Middlewares/lvgl/
+!Middlewares/lvgl/lv_port_disp.c
+!Middlewares/lvgl/lv_port_disp.h
+!Middlewares/lvgl/lv_port_indev.c
+!Middlewares/lvgl/lv_port_indev.h
